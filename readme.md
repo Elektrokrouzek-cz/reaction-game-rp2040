@@ -7,4 +7,6 @@ gerber folder.
 
 **Happy soldering!**
 
+![Photo](doc/photo.png)
 ![3D view](doc/3d_view_top.png)
+
